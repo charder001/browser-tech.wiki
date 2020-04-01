@@ -13,3 +13,8 @@ Everything works as it should
 ## samsung galaxy s10 - Chrome 80
 Everything works as it should
 ![Screenshot_20200401-101000_Chrome](https://user-images.githubusercontent.com/43436118/78114353-6cf4e700-7401-11ea-9b07-7af296044931.jpg)
+
+## Samsung galaxy S10 - Samsung internet 11.1
+Everything works as it should
+![Screenshot_20200401-101537_Samsung Internet](https://user-images.githubusercontent.com/43436118/78114573-c65d1600-7401-11ea-81dc-616dd178ba88.jpg)
+
