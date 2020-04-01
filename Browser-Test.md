@@ -21,3 +21,7 @@ Everything works as it should
 ## Samsung galaxy s7 - chrome 79
 Working as intended
 ![Screenshot_20200401-110723](https://user-images.githubusercontent.com/43436118/78119717-21ded200-7409-11ea-8961-08c955f40d54.png)
+
+## Samsung galaxy s7 - Samsung internet 10
+![Screenshot_20200401-110957](https://user-images.githubusercontent.com/43436118/78119873-62d6e680-7409-11ea-82f2-bf2524320ac1.png)
+
