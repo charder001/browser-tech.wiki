@@ -18,3 +18,6 @@ Everything works as it should
 Everything works as it should
 ![Screenshot_20200401-101537_Samsung Internet](https://user-images.githubusercontent.com/43436118/78114573-c65d1600-7401-11ea-81dc-616dd178ba88.jpg)
 
+## Samsung galaxy s7 - chrome 79
+Working as intended
+![Screenshot_20200401-110723](https://user-images.githubusercontent.com/43436118/78119717-21ded200-7409-11ea-8961-08c955f40d54.png)
