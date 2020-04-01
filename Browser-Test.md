@@ -1,0 +1,11 @@
+## Desktop - Chrome 80
+Everything works as it should
+![desktop-chrome80](https://user-images.githubusercontent.com/43436118/78113400-f99ea580-73ff-11ea-9b91-e9db37227ae1.PNG)
+
+## Desktop - firefox 75.0
+Everything works as it should
+![desktop-firefox75](https://user-images.githubusercontent.com/43436118/78113698-64e87780-7400-11ea-9d3b-27cb39145ebc.PNG)
+
+## Desktop - edge 18
+Everything works as it should
+![desktop-edge18](https://user-images.githubusercontent.com/43436118/78113807-93fee900-7400-11ea-8134-84ffbd8c490c.PNG)
