@@ -9,3 +9,7 @@ Everything works as it should
 ## Desktop - edge 18
 Everything works as it should
 ![desktop-edge18](https://user-images.githubusercontent.com/43436118/78113807-93fee900-7400-11ea-8134-84ffbd8c490c.PNG)
+
+## samsung galaxy s10 - Chrome 80
+Everything works as it should
+![Screenshot_20200401-101000_Chrome](https://user-images.githubusercontent.com/43436118/78114353-6cf4e700-7401-11ea-9b07-7af296044931.jpg)
